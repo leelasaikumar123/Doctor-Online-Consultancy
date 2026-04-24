@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:linear-gradient(135deg,#e0e7ff,#f8fafc);
+}
+
+/* page center */
+.one{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:30px 16px;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* single login-style card */
+.two{
+  width:100%;
+  max-width:520px;
+  background:#ffffff;
+  border-radius:24px;
+  padding:36px 32px;
+  box-shadow:0 20px 60px rgba(15,23,42,0.10);
+  border:1px solid #e5e7eb;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+
+/* labels */
+.two h3,
+.three h3{
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:1.4px;
+  color:#94a3b8;
+  margin-top:6px;
+}
+
+/* main headings */
+.two h1,
+.three h1{
+  font-size:30px;
+  font-weight:800;
+  color:#0f172a;
+  line-height:1.2;
+}
+
+/* doctor speciality */
+.two h5{
+  font-size:16px;
+  color:#10b981;
+  font-weight:600;
+  padding-bottom:18px;
+  border-bottom:1px solid #e5e7eb;
+  margin-bottom:4px;
+}
+
+/* inner section */
+.three{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+width:520px;
+  background:#ffffff;
+  border-radius:24px;
+  padding:36px 32px;
+}
+
+/* advice */
+.three h4{
+  font-size:17px;
+  line-height:1.7;
+  color:#475569;
+  font-weight:500;
+}
+
+/* recommendation */
+.three p{
+  font-size:16px;
+  line-height:1.7;
+  color:#64748b;
+}
+
+/* medication card */
+.three h1:last-child{
+  margin-top:10px;
+  background:#ecfdf5;
+  color:#065f46;
+  padding:16px 18px;
+  border-radius:16px;
+  border:1px solid #bbf7d0;
+  font-size:20px;
+  font-weight:700;
+}
+
+/* hover effect */
+.two:hover{
+  transform:translateY(-3px);
+  transition:0.25s ease;
+  box-shadow:0 25px 65px rgba(15,23,42,0.14);
+}
+
+/* mobile */
+@media(max-width:600px){
+
+  .two{
+    padding:26px 20px;
+    border-radius:18px;
+  }
+
+  .two h1,
+  .three h1{
+    font-size:24px;
+  }
+
+  .three h4,
+  .three p{
+    font-size:15px;
+  }
+
+  .three h1:last-child{
+    font-size:18px;
+  }
+}

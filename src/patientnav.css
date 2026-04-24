@@ -1,0 +1,82 @@
+*{
+    margin: 0px;
+}
+.nav-bar{
+    width: 100vw;
+    height: 10vh;
+    background: linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 28px;
+    /* border-radius: 14px; */
+    /* margin: 8px auto; */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+}
+
+.nav1,.nav2{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 100%;
+}
+
+.nav1{
+    justify-content: flex-start;
+}
+
+.nav2{
+    justify-content: flex-end;
+}
+
+/* Hospital Logo */
+.nav1-logo{
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background-color: #0b8f7e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.7rem;
+    box-shadow: 0 4px 12px rgba(11,143,126,0.4);
+    cursor: pointer;
+}
+
+/* Tanu Medicare Text */
+.nav1 h1:last-child{
+    font-size: 2rem;
+    font-weight: 800;
+    color: #ffffff;
+    font-family: "Poppins", "Segoe UI", sans-serif;
+    letter-spacing: 1px;
+}
+
+/* Right side */
+.nav2-logo{
+    font-size: 1.8rem;
+}
+
+.nav2 h1{
+    font-size: 1.1rem;
+    color: white;
+    font-weight: 600;
+}
+
+.nav2 button{
+    background: white;
+    color: #1e3a8a;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.nav2 button:hover{
+    background: #facc15;
+    color: #111827;
+    transform: translateY(-2px);
+}
+
